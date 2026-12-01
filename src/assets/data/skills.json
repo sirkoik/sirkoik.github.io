@@ -1,0 +1,93 @@
+{
+    "sectionName": "Skills",
+    "data": [
+        {
+            "name": "Web development",
+            "skills": [
+                "HTML",
+                "CSS",
+                "Sass / SCSS",
+                "JavaScript",
+                "Angular",
+                "TypeScript",
+                "React",
+                "jQuery",
+                "JSON",
+                "XML",
+                "Bootstrap",
+                "PHP",
+                "ThreeJS"
+            ]
+        },
+        {
+            "name": "Artificial Intelligence (AI)",
+            "skills": [
+                "Microsoft Copilot in Power Apps",
+                "Prompt engineering",
+                "Prompt enhancement",
+                "Fine tuning",
+                "AI security",
+                "ML model installation and use",
+                "Endpoint setup and consumption using web apps",
+                "ChatGPT",
+                "OpenAI API",
+                "Oracle Cloud Infrastructure (OCI) AI Services",
+                "Meta Llama2/Llama3"
+            ]
+        },
+        {
+            "name": "Cloud",
+            "skills": [
+                "Appian",
+                "Microsoft Power Platform"
+            ]
+        },
+        {
+            "name": "Performance / Usability / SEO",
+            "skills": [
+                "Lighthouse"
+            ]
+        },
+        {
+            "name": "Databases / backends",
+            "skills": [
+                "Dataverese",
+                "MariaDB",
+                "MySQL",
+                "SQLite",
+                "Firebase"
+            ]
+        },
+        {
+            "name": "Programming",
+            "skills": [
+                "Java",
+                "Perl"
+            ]
+        },
+        {
+            "name": "Scripting",
+            "skills": [
+                "VBA"
+            ]
+        },
+        {
+            "name": "Version control",
+            "skills": [
+                "Git",
+                "Github",
+                "Atlassian Bitbucket"
+            ]
+        },
+        {
+            "name": "Basic knowledge",
+            "skills": [
+                "NextJS",
+                "MongoDB",
+                "Vercel hosting",
+                "Jest",
+                "Python"
+            ]
+        }
+    ]
+}

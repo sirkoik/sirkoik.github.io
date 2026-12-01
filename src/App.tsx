@@ -1,8 +1,9 @@
 import { ClientOnly } from 'vite-react-ssg/single-page';
 import './App.css'
 // import CactusScene from './components/CactusScene';
-import PageLegacy from './components/PageLegacy';
+import PageContents from './components/PageContents';
 import { lazy, Suspense, useState } from 'react';
+import ToTop from './components/ToTop';
 
 const CactusScene = lazy(() => import('./components/CactusScene'));
 
@@ -31,9 +32,11 @@ function App() {
       
       <div className="flexContainer">
         <div className="pageContents">
-          <PageLegacy foregroundToggleFunction={onSetForeground} foregroundIsRendered={showForeground} />
+          <PageContents foregroundToggleFunction={onSetForeground} foregroundIsRendered={showForeground} />
         </div>
       </div>
+
+      <ToTop />
     </>
   );
 }

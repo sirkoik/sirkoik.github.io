@@ -1,0 +1,21 @@
+{
+    "sectionName": "In Progress",
+    "data": [
+        {
+            "name": "OpenAI API",
+            "description": "Learning about how to tune the hyperparameters and prompts to deliver desired outputs for user feedback in web apps that I am developing."
+        },
+        {
+            "name": "Python",
+            "description": "Specifically machine learning related Python programming. Using Jupyter notebooks."
+        },
+        {
+            "name": "NodeJS",
+            "description": null
+        },
+        {
+            "name": "NextJS",
+            "description": null
+        }
+    ]
+}

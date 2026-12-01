@@ -6,46 +6,6 @@ html {
   scroll-padding-top: 2rem;
 }
 
-body {
-  /* margin: 0; */
-  /* font-family: Merriweather, serif; */
-  /* font-size: 18pt; */
-
-  /* background-color: skyblue; */
-  /* background: radial-gradient(transparent, #00378f94); */
-  /* background: linear-gradient(
-    to bottom right,
-    white,
-    tan
-  );
-  background-size: cover;
-  background-attachment: fixed; */
-}
-
-/* .header {
-  position: sticky;
-  top: 0;
-
-  height: 2rem;
-  background: linear-gradient(0deg, forestgreen, #15cd15);
-  box-shadow: 0rem 0.2rem 1rem 0 rgba(0, 0, 0, 0.8);
-  display: flex;
-  align-items: center;
-  justify-content: space-evenly;
-} */
-
-/* .header a {
-  display: flex;
-  align-items: center;
-  color: white;
-  text-decoration: none;
-}
-
-.header a:hover {
-  color: green;
-  background-color: yellow;
-} */
-
 @media screen and (max-width: 500px) {
   html {
     scroll-padding-top: 3rem;
@@ -67,10 +27,10 @@ body {
   container-type: scroll-state;
   position: sticky;
   top: 0;
-  font-size: 0.5rem;
+  /* font-size: 0.5rem; */
 
   /* when stuck at the top, i.e. the user has scrolled past the stuck trigger point, the background changes to a solid color */
-  .resume-and-sm-container {
+  .resume-and-sm-container, .section-links {
     transition: background-color 1s ease;
 
     @container scroll-state(stuck:top) {
@@ -89,47 +49,31 @@ body {
   background-color: wheat;
 }
 
-.content:first-of-type {
+.content.first-content {
   margin-top: 1rem;
+}
+
+.floating-button-container {
+  transition: opacity 1s ease;
+  opacity: 1;
+}
+
+.floating-button-container-hidden {
+  transition: opacity 1s ease;
+  opacity: 0;
 }
 
 .content {
   padding: 1.5rem;
 
   background: linear-gradient(to bottom right, #ffecd2cc, tan);
+
+  margin: 4rem auto 4rem auto;
+  width: 80%;
+  border: 0.2rem solid green;
+  border-radius: 0.3rem;
+  box-shadow: 0rem 0rem 2rem orchid;
 }
-
-/* @media screen and (min-width: 501px) {
-  .content {
-    margin: 3rem auto 3rem auto;
-    width: 80%;
-    border: 0.5rem solid green;
-    border-radius: 1rem;
-    box-shadow: 0.25rem 0.25rem 0.5rem black;
-  }
-} */
-
-/* @media screen and (min-width: 501px) { */
-  .content {
-    margin: 2rem auto 4rem auto;
-    width: 80%;
-    border: 0.2rem solid green;
-    border-radius: 0.3rem;
-    box-shadow: 0rem 0rem 2rem orchid;
-  }
-/* } */
-
-/* @media screen and (orientation: landscape) {
-  .content {
-    width: 50%;
-  }
-}
-
-@media screen and (min-width: 1200px) {
-  .content {
-    width: 50%;
-  }
-} */
 
 @media screen and (min-width: 501px) {
   .color-cap {
@@ -270,18 +214,6 @@ ul.social-media li {
   padding: 5px;
 }
 
-/* .button {
-  text-shadow: 0.2rem 0.2rem 0.3rem grey;
-  box-shadow: 0.2rem 0.2rem 0.3rem grey;
-
-  text-decoration: none;
-  background: linear-gradient(to bottom right, lime, forestgreen);
-  color: white;
-  border: 0.25rem solid green;
-  border-radius: 0.6rem;
-  padding: 0.5rem;
-} */
-
 .button {
   text-shadow: 0.1rem 0.1rem 0.3rem grey;
   box-shadow: 0.1rem 0.1rem 0.2rem #a0a0a0;
@@ -326,10 +258,6 @@ ul.social-media li {
 
 .name-click {
   cursor: pointer;
-  text-decoration: none;
-  font-size: 1.5rem;
-  vertical-align: middle;
-  line-height: 2rem;
 }
 
 .hidden {
@@ -354,6 +282,11 @@ ol li img {
 
 .tech-image {
   cursor: pointer;
+}
+
+/* Header does not block scroll target */
+section {
+  scroll-margin-top: 15rem;
 }
 
 section p {
@@ -385,8 +318,6 @@ footer {
   color: sandybrown;
   padding: 1.5rem;
   font-size: 1em;
-  /* background-color: saddlebrown; */
-  /* background: linear-gradient(to bottom right, saddlebrown, rgba(0, 0, 0, 0.9)); */
   background: linear-gradient(
     to bottom right,
     hsl(25deg 76% 20% / 95%),

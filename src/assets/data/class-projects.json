@@ -1,0 +1,25 @@
+  {
+    "sectionName": "Class Projects",
+    "data": [
+      {
+        "name": "React",
+        "projects": [
+          {
+            "name": "React Meals",
+            "url": "https://react-meals-b821d.web.app/",
+            "description": "Basic food ordering app system. Concepts: Component reuse, state management, hooks, context, HTTP requests, side effects, REST APIs."
+          },
+          {
+            "name": "Quotes Page",
+            "url": "https://react-routing-practice-cef82.web.app/quotes?sort=desc",
+            "description": "Basic add / view quotes and comments system. Concepts: Routing, lazy loading, hooks, HTTP requests, side effects, REST APIs."
+          },
+          {
+            "name": "Meetups",
+            "url": "https://meetups-kohl.vercel.app/",
+            "description": "Basic add meetups form, individual meetup view and list view. Concepts: NextJS, server-side rendering, SSG, ISR, File-based routing, MongoDB connections, Vercel hosting."
+          }
+        ]
+      }
+    ]
+  }

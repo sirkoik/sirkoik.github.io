@@ -77,3 +77,8 @@ body {
     font-size: 1em;
   }
 }
+
+/* links */
+a {
+  text-decoration: none;
+}
