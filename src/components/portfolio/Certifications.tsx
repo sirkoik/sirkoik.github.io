@@ -37,7 +37,7 @@ export default function Certifications() {
     const badges = certifications.data.map(item => {
         if (item.badge === null || item.badge === undefined) return null;
         const srcUrl = badgeImages[item.badge];
-        if (srcUrl === null) return null;
+        if (!srcUrl) return null;
 
         return (<a
             key={item.name}

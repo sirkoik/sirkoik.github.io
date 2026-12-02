@@ -1,5 +1,5 @@
 /* Merriweather font from Google Fonts */
-@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@300&display=swap'); */
 
 html {
   scroll-behavior: smooth;
@@ -27,15 +27,14 @@ html {
   container-type: scroll-state;
   position: sticky;
   top: 0;
-  /* font-size: 0.5rem; */
 
   /* when stuck at the top, i.e. the user has scrolled past the stuck trigger point, the background changes to a solid color */
   .resume-and-sm-container, .section-links {
     transition: background-color 1s ease;
 
     @container scroll-state(stuck:top) {
+      /* background: linear-gradient(to bottom, wheat, wheat 90%, transparent 100%); */
       background-color: wheat;
-      
     }
   }
 }
@@ -53,14 +52,33 @@ html {
   margin-top: 1rem;
 }
 
-.floating-button-container {
-  transition: opacity 1s ease;
-  opacity: 1;
+.to-top {
+  position: fixed;
+  right: 3rem;
+  bottom: 2rem;
+  font-size: 1.5rem;
+  width: 3rem;
+  height: 3rem;
+  text-align: center;
+  font-family: 'VT323';
+
+  display: grid;
+  place-items: center;
+  transition: opacity 1s ease, visibility 1s;
 }
 
-.floating-button-container-hidden {
-  transition: opacity 1s ease;
-  opacity: 0;
+@supports (container-type: scroll-state) {
+  .to-top {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  @container portfolio-scroll scroll-state(scrollable: top) {
+    .to-top {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
 }
 
 .content {
@@ -363,3 +381,4 @@ footer a {
 .cert-badges img {
   width: 100%;
 }
+

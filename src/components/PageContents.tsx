@@ -11,7 +11,12 @@ import Classes from './portfolio/Classes';
 import ClassProjects from './portfolio/ClassProjects';
 import Achievements from './portfolio/Achievements';
 
-export default function PageContents(props: any) {
+interface PageContentsProps {
+    foregroundToggleFunction: () => void,
+    foregroundIsRendered: boolean
+}
+
+export default function PageContents(props: PageContentsProps) {
     const sections = [
         <Portfolio />,
         <Certifications />,

@@ -31,12 +31,12 @@ function App() {
       </div>
       
       <div className="flexContainer">
-        <div className="pageContents">
+        <div className="page-contents">
           <PageContents foregroundToggleFunction={onSetForeground} foregroundIsRendered={showForeground} />
+          <ToTop />
         </div>
       </div>
 
-      <ToTop />
     </>
   );
 }
