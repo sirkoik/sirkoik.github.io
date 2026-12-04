@@ -22,6 +22,11 @@ html {
   }
 }
 
+.header-title {
+    font-family: Silkscreen;
+    text-align: center;
+}
+
 /* Sticky header that is a scroll-state container */
 .sticky-header {
   container-type: scroll-state;
@@ -49,10 +54,15 @@ html {
 }
 
 .content.first-content {
-  margin-top: 1rem;
+  margin-top: 0;
+  /* font-size: larger; */
 }
 
 .to-top {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
   position: fixed;
   right: 3rem;
   bottom: 2rem;
@@ -67,6 +77,11 @@ html {
   transition: opacity 1s ease, visibility 1s;
 }
 
+.to-top-show {
+    opacity: 1;
+    visibility: visible;
+}
+
 @supports (container-type: scroll-state) {
   .to-top {
     opacity: 0;
@@ -77,6 +92,7 @@ html {
     .to-top {
       opacity: 1;
       visibility: visible;
+      pointer-events: auto;
     }
   }
 }

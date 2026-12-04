@@ -1,0 +1,18 @@
+.button-retro-tan {
+    border: 0.1rem solid green;
+    padding: 0.2rem 1rem 0.2rem 1rem;
+    margin: 0.5rem 1rem 0 1rem;
+    background: wheat;
+    box-shadow: 0.2rem 0.2rem darkgray;
+}
+
+/* Section links near the top of the page. */
+.section-links {
+    margin-bottom: 2rem;
+    justify-content: center; 
+    color: green; 
+    padding-top: 1rem; 
+    padding-bottom: 1rem; 
+    display: flex; 
+    flex-wrap: wrap;
+}

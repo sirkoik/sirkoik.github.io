@@ -36,11 +36,7 @@ export default function PageContents(props: PageContentsProps) {
                 <main style={{ paddingBottom: '1rem', display: props.foregroundIsRendered? '' : 'none' }}>
                     <Header />
 
-                    <div className="content first-content">
-                        <p><span>Hi, I'm Alex. Below, you can find my portfolio, certifications, what I'm working on right now, classes, achievements, blog posts, and more.</span></p>
-                    </div>
-
-                    {sections.map((section, index) => <div className="content" key={'section' + index}>{section}</div>)}
+                    {sections.map((section, index) => <div className="content first-content" key={'section' + index}>{section}</div>)}
                 </main>
 
 

@@ -1,13 +1,13 @@
 import headerLinks from '../assets/data/header-links.json';
 
+import '../assets/styles/interface.css';
+
 import linkedInIcon from '../assets/images/icons/LinkedIn_Logo.svg';
 import githubIcon from '../assets/images/icons/github.svg';
 import pluralsightIcon from '../assets/images/icons/Pluralsight.svg';
 
 import pdfImage from '../assets/images/icons/pdf.svg';
-import { useStickyState } from '../hooks/stickyState';
-import AudioName from './AudioName';
-import type { CSSProperties } from 'react';
+import { useStickyStatePolyfill } from '../hooks/scrollState-polyfills';
 
 const resumeData = headerLinks.data.filter(item => item.type === 'resume')[0];
 const socialData = headerLinks.data.filter(item => item.show === true && item.type === 'social');
@@ -19,21 +19,13 @@ const headerImages: Readonly<Record<string, string | undefined>> = {
     pdfImage
 };
 
-const sectionLink: CSSProperties = {
-    border: '0.1rem solid green',
-    padding: '0.2rem 1rem 0.2rem 1rem',
-    margin: '0.5rem 1rem 0 1rem',
-    background: "wheat",
-    boxShadow: "0.2rem 0.2rem darkgray"
-}
-
 export default function Header() {
-    const { headerRef, sentinelRef } = useStickyState<HTMLElement>();
+    const { headerRef, sentinelRef } = useStickyStatePolyfill<HTMLElement>();
 
     return (
         <>
-            <div style={headings} className="headings">
-                <span style={heading} className="heading">Alexander Koik-Cestone</span><br />
+            <div className="headings header-title">
+                <span className="heading">Alexander Koik-Cestone</span><br />
                 <span className="subheading">Appian and Microsoft Power Platform developer</span>
             </div>
             <div className="sticky-sentinel" aria-hidden="true" ref={sentinelRef}></div>
@@ -84,42 +76,17 @@ export default function Header() {
                             </div>
                         </div>
                     </div>
-                    <div style={sectionLinks} className="section-links">
-                        <a href="#portfolio" style={sectionLink}>Portfolio</a>
-                        <a href="#certifications" style={sectionLink}>Certs</a>
-                        <a href="#skills" style={sectionLink}>Skills</a>
-                        <a href="#in-progress" style={sectionLink}>In Progress</a>
-                        <a href="#blog" style={sectionLink}>Blog</a>
-                        {/* <AudioName type="compact" style={sectionLink} /> */}
+                    <div className="section-links">
+                        <a href="#portfolio" className="button-retro-tan">Portfolio</a>
+                        <a href="#certifications" className="button-retro-tan">Certs</a>
+                        <a href="#in-progress" className="button-retro-tan">In Progress</a>
+                        <a href="#skills" className="button-retro-tan">Skills</a>
+                        <a href="#blog" className="button-retro-tan">Blog</a>
+                        {/* <AudioName type="compact" className="button-retro-tan" /> */}
                     </div> 
                 </section>
             </header>
         </>
     );
 };
-
-const headings: CSSProperties = {
-    fontFamily: 'Silkscreen',
-    textAlign: 'center',
-    // clear: 'none',
-    // fontSize: '2em'
-}
-
-const heading: CSSProperties = {
-    //   color: 'rgba(80, 206, 126,0.8)',
-    //   color: 'rgba(49, 126, 79, 0.8)',
-    color: 'green',
-    textShadow: '0.1rem 0.1rem 0.1rem white',
-    display: 'inline-block'
-}
-
-const sectionLinks: CSSProperties = {
-    marginBottom: '2rem',
-    justifyContent: 'center', 
-    color: 'green', 
-    // paddingTop: '1rem', 
-    paddingBottom: '1rem', 
-    display: 'flex', 
-    flexWrap: 'wrap',
-}
 

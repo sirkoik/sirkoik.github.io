@@ -33,6 +33,19 @@ body {
   overflow-y: scroll;
 }
 
+/* polyfill for to top button*/
+.page-contents.is-scrolled .to-top {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.heading {
+    color: green;
+    text-shadow: 0.1rem 0.1rem 0.1rem white;
+    display: inline-block;
+}
+
 .subheading {
   font-size: 0.5em;
 }
