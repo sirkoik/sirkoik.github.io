@@ -1,5 +1,12 @@
-sounds/name_data
-sounds/name.aup
+# Working assets to exclude
+src/assets/sounds/name_data
+src/assets/sounds/name.aup
+
+src/assets/data/blog-legacy.html
+src/assets/data/skills-legacy.html
+
+# Todo list
+TODO.md
 
 # Logs
 logs

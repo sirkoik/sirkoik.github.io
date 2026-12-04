@@ -1,12 +1,16 @@
 import { ClientOnly } from 'vite-react-ssg/single-page';
 import './App.css'
 // import CactusScene from './components/CactusScene';
-import PageLegacy from './components/PageLegacy';
-import { lazy, Suspense, useState } from 'react';
+import PageContents from './components/PageContents';
+import { lazy, Suspense, useRef, useState } from 'react';
+import ToTop from './components/ToTop';
+import { useScrolledStatePolyfill } from './hooks/scrollState-polyfills';
 
 const CactusScene = lazy(() => import('./components/CactusScene'));
 
 function App() {
+  const pageContentsRef = useRef<HTMLDivElement>(null);
+  useScrolledStatePolyfill(pageContentsRef);
   const [showForeground, setShowForeground] = useState(true);
 
   const onSetForeground = () => {
@@ -30,10 +34,12 @@ function App() {
       </div>
       
       <div className="flexContainer">
-        <div className="pageContents">
-          <PageLegacy foregroundToggleFunction={onSetForeground} foregroundIsRendered={showForeground} />
+        <div className="page-contents" ref={pageContentsRef}>
+          <PageContents foregroundToggleFunction={onSetForeground} foregroundIsRendered={showForeground} />
+          <ToTop />
         </div>
       </div>
+
     </>
   );
 }

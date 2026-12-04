@@ -1,0 +1,75 @@
+{
+  "sectionName": "Header",
+  "data": [
+    {
+      "type": "resume",
+      "show": true,
+      "label": "Résumé",
+      "url": "CurriculumVitae/Alexander_Koik-Cestone_resume.pdf",
+      "title": "Open my resume in PDF format",
+      "ariaLabel": "Alex Koik-Cestone's resume in PDF format",
+      "image": "pdfImage",
+      "imageDimensions": {
+        "width": 64,
+        "height": 64
+      }
+    },
+    {
+        "type": "separator"
+    },
+    {
+      "type": "social",
+      "name": "Email",
+      "show": false,
+      "id": "email-container",
+      "className": "sm g-recaptcha email-addr",
+      "title": "Email me",
+      "ariaLabel": "Email me",
+      "image": "gmailIcon"
+    },
+    {
+      "type": "social",
+      "name": "LinkedIn",
+      "show": true,
+      "url": "https://www.linkedin.com/in/alexander-koik-cestone-89304556",
+      "target": "_blank",
+      "rel": "noopener",
+      "title": "My LinkedIn page",
+      "ariaLabel": "LinkedIn profile",
+      "image": "linkedInIcon"
+    },
+    {
+      "type": "social",
+      "name": "GitHub",
+      "show": true,
+      "url": "https://github.com/sirkoik",
+      "target": "_blank",
+      "rel": "noopener",
+      "title": "My Github repositories",
+      "ariaLabel": "Github",
+      "image": "githubIcon"
+    },
+    {
+      "type": "social",
+      "name": "Pluralsight",
+      "show": true,
+      "url": "https://app.pluralsight.com/profile/alexander-koik-cesto",
+      "target": "_blank",
+      "rel": "noopener",
+      "title": "My Pluralsight Skills profile",
+      "ariaLabel": "Pluralsight",
+      "image": "pluralsightIcon"
+    },
+    {
+      "type": "social",
+      "name": "Twitter",
+      "show": false,
+      "url": "https://twitter.com/sirkoik",
+      "target": "_blank",
+      "rel": "noopener",
+      "title": "Twitter",
+      "ariaLabel": "My Twitter",
+      "image": "twitterCircularIcon"
+    }
+  ]
+}

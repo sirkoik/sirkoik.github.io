@@ -1,0 +1,152 @@
+{
+  "sectionName": "Portfolio",
+  "data": [
+    {
+      "name": "Celestial Compare",
+      "url": "Celestial-Compare/",
+      "description": "Compare solar system objects by physical properties.",
+      "technologies": [
+        "ReactJS",
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ],
+      "skills": [
+        "Demonstrates skills in ReactJS.",
+        "Concepts: Context, component reuse, state management, routing, hooks, two-way databinding, modules, number precision, table layouts, and styling.",
+        "Technologies: ReactJS, React Router, useContext, useState, useMemo, JSX, CSS Modules, Create-React-App, Webpack, JavaScript (ES6), CSS3, HTML5."
+      ]
+    },
+    {
+      "name": "CountIt",
+      "url": "/CountIt",
+      "description": "Live sentence, word, character, and paragraph counter. Portable script.",
+      "technologies": [
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "name": "February",
+      "url": "February/",
+      "description": "Animated Valentine's Day greeting card with customizable message.",
+      "technologies": [
+        "ThreeJS"
+      ]
+    },
+    {
+      "name": "Snowy Scene",
+      "url": "FallingObjects/",
+      "description": "Winter scene with animated snow.",
+      "technologies": [
+        "ThreeJS"
+      ]
+    },
+    {
+      "name": "Christmas Comet Story",
+      "url": "BorisovXmas/",
+      "description": "Narrated tale about extrasolar comet 2P/Borisov.",
+      "technologies": [
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "name": "Analog Clock",
+      "url": "Analog-Clock/",
+      "description": "Analog clock with customizable hands and units.",
+      "technologies": [
+        "Babel",
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "name": "Jokes",
+      "url": "Jokes/",
+      "description": "Jokes page with rimshot button.",
+      "technologies": []
+    },
+    {
+      "name": "Happy Easter!",
+      "url": "Jerusalem-Cross/",
+      "description": "3D rotating n=1 Jerusalem Cross cube.",
+      "technologies": [
+        "ThreeJS"
+      ]
+    },
+    {
+      "name": "Happy Birthday, BJ!",
+      "url": "BJ2019/",
+      "description": "CISSP birthday cake.",
+      "technologies": [
+        "ThreeJS"
+      ]
+    },
+    {
+      "name": "Happy St. Patrick's Day!",
+      "url": "StPatricksDay",
+      "description": "Animated clover.",
+      "technologies": []
+    },
+    {
+      "name": "Countdown to New Year's",
+      "url": "New-Years-Countdown/",
+      "description": "New Year's countdown with tinsel.",
+      "technologies": [
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "name": "Happy Mother's Day!",
+      "url": "Mothers-Day-2019/",
+      "description": "Happy Mother's Day in 3D.",
+      "technologies": [
+        "ThreeJS"
+      ]
+    },
+    {
+      "name": "Collatz Conjecture",
+      "url": "https://output.jsbin.com/nupubis",
+      "description": "Interactive example of the Collatz Conjecture.",
+      "technologies": [
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "Capitalize",
+      "url": "https://jsfiddle.net/SirKoik/1y54re7w/#Result",
+      "description": "Capital letter formatter.",
+      "technologies": [
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "HTML5 Hearts",
+      "url": "https://jsfiddle.net/SirKoik/eaga2sbv/3/embedded/#Result",
+      "description": "A web valentine.",
+      "technologies": [
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "name": "SirKoik's JS Fiddles",
+      "url": "https://jsfiddle.net/user/SirKoik/fiddles/",
+      "description": "JS Fiddles.",
+      "technologies": []
+    },
+    {
+      "name": "SirKoik's Quizlet",
+      "url": "https://quizlet.com/SirKoik",
+      "description": "Quizlets on topics like Security+.",
+      "technologies": []
+    }
+  ]
+}

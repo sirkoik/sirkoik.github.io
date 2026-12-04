@@ -1,11 +1,11 @@
 import { useRef, useState, type MouseEvent } from "react";
 
-export default function AudioName() {
+export default function AudioName(props: any) {
     const audioRef = useRef<HTMLAudioElement | null>(null);
     const startingRef = useRef(false);
     const [pronounceName, setPronounceName] = useState('Make sure your audio is turned on!');
 
-    const playName = async (e: MouseEvent<HTMLButtonElement>) => {
+    const playName = async (e: MouseEvent< HTMLAnchorElement | HTMLButtonElement>) => {
         e.preventDefault();
         if (startingRef.current) return false;
 
@@ -35,10 +35,18 @@ export default function AudioName() {
 
     return (
         <>
-        <div style={{textAlign: 'center'}}>
-            <button className="button" onClick={playName} style={{ fontSize: '1.5rem', fontFamily: 'VT323', cursor: 'pointer'}}>Pronounce my name</button><br/>
-            <span className="wheat-highlight">({pronounceName})</span>
-        </div>
+            {props.type === "compact" ?
+                <a
+                    href="#"
+                    style={props.style}
+                    onClick={playName}
+                    title="Phonetic pronounciation"
+                    aria-label="Phonetic pronounciation"
+                >🔊</a>
+                : <div style={{ textAlign: 'center' }}>
+                    <button className="button" onClick={playName} style={{ fontSize: '1.5rem', fontFamily: 'VT323', cursor: 'pointer' }}>Pronounce my name</button><br />
+                    <span className="wheat-highlight">({pronounceName})</span>
+                </div>}
         </>
     );
 }

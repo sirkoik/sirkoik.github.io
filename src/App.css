@@ -22,13 +22,28 @@ body {
   align-items: center;
 }
 
-.pageContents {
-  /* background-color: rgba(80, 206, 126, 0.8); */
+.page-contents {
   display: flex;
   font-family: 'VT323';
-  /* font-size: 0.5rem; */
-  /* width: 80%; */
+
+  container-type: scroll-state;
+  container-name: portfolio-scroll;
+  scroll-behavior: smooth;
+  
   overflow-y: scroll;
+}
+
+/* polyfill for to top button*/
+.page-contents.is-scrolled .to-top {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.heading {
+    color: green;
+    text-shadow: 0.1rem 0.1rem 0.1rem white;
+    display: inline-block;
 }
 
 .subheading {
@@ -40,7 +55,7 @@ body {
     font-size: 18pt;
   }
 
-  .pageContents {
+  .page-contents {
     width: 100%;
   }
 
@@ -65,7 +80,7 @@ body {
     font-size: 18pt;
   }
 
-  .pageContents {
+  .page-contents {
     width: 100%;
   }
 
@@ -75,5 +90,17 @@ body {
 
   .subheading {
     font-size: 1em;
+  }
+}
+
+/* links */
+a {
+  text-decoration: none;
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+  .page-contents {
+    scroll-behavior: auto;
   }
 }

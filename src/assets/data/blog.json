@@ -1,0 +1,16 @@
+  {
+    "sectionName": "Blog",
+    "data": [
+      {
+        "name": "Webpack",
+        "date": "2/4/2022",
+        "content": "Lately I have been learning a lot about the ins and outs of webpack. I use it in my React and Angular projects, but now I know much more about how it works, as I've converted my BorisovXmas project (Github, Live Site) into a webpack-based one that can generate builds of minified HTML, JavaScript, and CSS. I plan to do the same with my main page and some other projects which do not yet have minification workflows.",
+        "links": {
+          "webpack": "https://webpack.js.org/",
+          "github": "https://github.com/sirkoik/BorisovXmas",
+          "liveSite": "https://sirkoik.github.io/BorisovXmas"
+        },
+        "image": "webpackLogo"
+      }
+    ]
+  }

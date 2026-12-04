@@ -1,0 +1,101 @@
+{
+  "sectionName": "Certifications",
+  "data": [
+    {
+      "name": "CompTIA Security+ ce Certification",
+      "url": "https://www.credly.com/badges/d6475abc-a1b4-4731-9699-90f464d3d389/public_url",
+      "date": "Sep 2025",
+      "badge": "securityBadge"
+    },
+    {
+      "name": "Oracle Cloud Infrastructure 2024 Generative AI Certified Professional",
+      "url": "https://sirkoik.github.io/CurriculumVitae/certifications/Oracle-Cloud-Infrastructure-2024-Generative-AI-Certified-Professional/Oracle-Cloud-Infrastructure-2024-Generative-AI-Certified-Professional-eCertificate.pdf",
+      "date": "Aug 2024",
+      "badge": "ociBadge"
+    },
+    {
+      "name": "Microsoft Certified: Power Platform Developer Associate",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/AlexKoikCestone-7541/99C5F49578EE2C21?sharingId=DCF7D068E6ED12E6",
+      "date": "Mar 2024 (Renewed Mar 2025)",
+      "badge": "microsoftAssociateBadge"
+    },
+    {
+      "name": "Microsoft 365 Certified: Fundamentals",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/AlexKoikCestone-7541/34191BBB3EBF09A3?sharingId=DCF7D068E6ED12E6",
+      "date": "Jul 2023",
+      "badge": null
+    },
+    {
+      "name": "Lean Six Sigma Yellow Belt",
+      "url": "https://api.badgr.io/public/assertions/KE5P9gfoQ7S3-hpvZP4PIQ",
+      "date": "May 2022",
+      "badge": "leanSigmaYellowBeltBadge"
+    },
+    {
+      "name": "Lean Six Sigma White Belt",
+      "url": "https://api.badgr.io/public/assertions/JhPP0s2rQWWGrc9ZkYqhkg",
+      "date": "Feb 2022",
+      "badge": null
+    },
+    {
+      "name": "Certified in Cybersecurity (CC)",
+      "url": "https://www.credly.com/badges/f0aab7ce-2f5d-4569-8705-3dc23fc34200/public_url",
+      "date": "Sep 2022",
+      "badge": "ccIsc2Badge"
+    },
+    {
+      "name": "Appian Certified Senior Developer",
+      "url": "https://community.appian.com/members/alexanderk5370?badge=cert&now=638483685447952604",
+      "date": "Sep 2022",
+      "badge": "appianSeniorDeveloperBadge"
+    },
+    {
+      "name": "Appian Certified Associate Developer",
+      "url": "https://community.appian.com/members/alexanderk5370?badge=cert&now=638483685447952604",
+      "date": "Aug 2022",
+      "badge": null
+    },
+    {
+      "name": "Appian Certified Analyst",
+      "url": "https://community.appian.com/members/alexanderk5370?badge=cert&now=638483685447952604",
+      "date": "Jul 2022",
+      "badge": null
+    },
+    {
+      "name": "Microsoft Certified: Security, Compliance, and Identity Fundamentals",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/AlexKoikCestone-7541/DF45C662407C41C5?sharingId=DCF7D068E6ED12E6",
+      "date": "Mar 2022",
+      "badge": null
+    },
+    {
+      "name": "Microsoft Certified: Azure Data Fundamentals",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/AlexKoikCestone-7541/37294D69297F1741?sharingId=DCF7D068E6ED12E6",
+      "date": "Feb 2022",
+      "badge": null
+    },
+    {
+      "name": "Microsoft Certified: Power Platform Fundamentals",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/AlexKoikCestone-7541/CE492D7BE04E2F0D?sharingId=DCF7D068E6ED12E6",
+      "date": "Feb 2022",
+      "badge": null
+    },
+    {
+      "name": "Microsoft Certified: Azure Fundamentals",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/AlexKoikCestone-7541/51E3A61AEA2E3998?sharingId=DCF7D068E6ED12E6",
+      "date": "Jan 2022",
+      "badge": null
+    },
+    {
+      "name": "JSE – Certified Entry-Level JavaScript Programmer [JSE-40-01]",
+      "url": "https://www.credly.com/badges/e75210e4-8d08-43ea-af72-ec70ef666eee/public_url",
+      "date": "Dec 2021",
+      "badge": "openedgBadge"
+    },
+    {
+      "name": "Microsoft Certified: Azure AI Fundamentals",
+      "url": "https://learn.microsoft.com/api/credentials/share/en-us/AlexKoikCestone-7541/32EE850D92B0C609?sharingId=DCF7D068E6ED12E6",
+      "date": "Dec 2021",
+      "badge": null
+    }
+  ]
+}

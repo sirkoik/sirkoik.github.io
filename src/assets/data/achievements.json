@@ -1,0 +1,21 @@
+  {
+    "sectionName": "Code Challenges & Achievements",
+    "data": [
+      {
+        "name": "Code challenges archive",
+        "url": "https://github.com/sirkoik/code-challenges",
+        "description": "Archive of my code challenges"
+      },
+      {
+        "name": "Codewars",
+        "url": "https://www.codewars.com/users/sirkoik",
+        "badgeUrl": "https://www.codewars.com/users/sirkoik/badges/micro",
+        "description": "Codewars badge"
+      },
+      {
+        "name": "Microsoft Docs achievements and badges",
+        "url": "https://docs.microsoft.com/en-us/users/alexkoikcestone-7541/",
+        "description": "Microsoft Learn coursework that I have completed."
+      }
+    ]
+  }

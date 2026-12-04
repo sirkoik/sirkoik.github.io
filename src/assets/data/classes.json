@@ -1,0 +1,77 @@
+  {
+    "sectionName": "Classes",
+    "data": [
+      {
+        "name": "Node.JS: The Big Picture.",
+        "url": "https://sirkoik.github.io/CurriculumVitae/certifications/Nodejs-The-Big-Picture/certificate.pdf",
+        "rel": null,
+        "provider": "Pluralsight",
+        "date": "September 2021",
+        "description": "Learned about the NodeJS event loop, event emitters, streams, Node Package Manager (npm), and testing with Mocha and Chai."
+      },
+      {
+        "name": "React - The Complete Guide.",
+        "url": "https://www.udemy.com/certificate/UC-2196f0cf-2dce-4a11-9d8e-421827506ad1/",
+        "rel": "noopener",
+        "provider": "Udemy",
+        "date": "September 2021",
+        "description": "Learned how to write dynamic websites using the React library. Also learned how to use libraries like Redux and NextJS."
+      },
+      {
+        "name": "React: The Big Picture.",
+        "url": "https://sirkoik.github.io/CurriculumVitae/certifications/React-The-Big-Picture/certificate.pdf",
+        "rel": null,
+        "provider": "Pluralsight",
+        "date": "May 2021",
+        "description": "Learned about the basics of the React library and how it compares to frameworks like Angular, Vue, and Ember."
+      },
+      {
+        "name": "Agile for One.",
+        "url": "https://sirkoik.github.io/CurriculumVitae/certifications/Agile-for-One/certificate.pdf",
+        "rel": null,
+        "provider": "Pluralsight",
+        "date": "May 2021",
+        "description": "Learned basic Agile and Scrum techniques for managing projects."
+      },
+      {
+        "name": "Git & Github - The Practical Guide.",
+        "url": "https://sirkoik.github.io/CurriculumVitae/certifications/certificate-of-completion-for-git-github-the-practical-guide.pdf",
+        "rel": null,
+        "provider": "Academind",
+        "date": "Dec 2020",
+        "description": "Learned the basics of both Git and GitHub."
+      },
+      {
+        "name": "Angular - The Complete Guide (2020 Edition).",
+        "url": "https://www.udemy.com/certificate/UC-624f6f83-940e-428f-accd-d16113661ded",
+        "rel": "noopener",
+        "provider": "Udemy",
+        "date": "Oct 2020",
+        "description": "Learned how to create dynamic websites using the Angular framework."
+      },
+      {
+        "name": "Complete AJAX Using Bootstrap, PHP from Basic to Advanced.",
+        "url": "https://www.udemy.com/certificate/UC-E3EMJE4O",
+        "rel": "noopener",
+        "provider": "Udemy",
+        "date": "Apr 2018",
+        "description": "Learned AJAX, Bootstrap CSS, and the PHP programming language."
+      },
+      {
+        "name": "The Complete HTML & CSS Course, From Novice to Professional.",
+        "url": "https://www.udemy.com/certificate/UC-QZDWYX3V",
+        "rel": "noopener",
+        "provider": "Udemy",
+        "date": "Apr 2017",
+        "description": "Learned the HTML and CSS languages for writing website front-ends."
+      },
+      {
+        "name": "Complete jQuery and jQuery UI Course for Beginner.",
+        "url": "https://www.udemy.com/certificate/UC-4V285L2N",
+        "rel": "noopener",
+        "provider": "Udemy",
+        "date": "Dec 2016",
+        "description": "Learned how to use jQuery, a dynamic JavaScript framework for web pages."
+      }
+    ]
+  }
