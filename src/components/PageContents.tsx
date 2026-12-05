@@ -1,5 +1,3 @@
-/* bringing in the old structure of the main page for now */
-
 import '../assets/styles/portfolio.css';
 import Header from './Header';
 import Portfolio from './portfolio/Portfolio';
